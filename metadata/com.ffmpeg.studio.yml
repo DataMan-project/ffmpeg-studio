@@ -4,17 +4,17 @@ Categories:
 
 License: GPL-3.0-only
 
-SourceCode: https://REPLACE_ME/ffmpeg-studio
-IssueTracker: https://REPLACE_ME/ffmpeg-studio/issues
-Changelog: https://REPLACE_ME/ffmpeg-studio/blob/main/CHANGELOG.md
+SourceCode: https://github.com/DataMan-project/ffmpeg-studio
+IssueTracker: https://github.com/DataMan-project/ffmpeg-studio/issues
+Changelog: https://github.com/DataMan-project/ffmpeg-studio/blob/main/CHANGELOG.md
 
 RepoType: git
-Repo: https://REPLACE_ME/ffmpeg-studio
+Repo: https://github.com/DataMan-project/ffmpeg-studio
 
 Builds:
   - versionName: 1.0
     versionCode: 1
-    commit: REPLACE_WITH_COMMIT_HASH
+    commit: 42d71dedb8d12ffeec9b6528b6dbc5857e3fd9b7
     prebuild:
       - sed -i '/aapt2FromMavenOverride/d' gradle.properties
       - echo 'sdk.dir=/opt/android-sdk' > local.properties
