@@ -51,6 +51,9 @@ android.aapt2FromMavenOverride=/root/bin/aapt2
 Добровольная поддержка: https://dataman-pjt.xo.je/donate.php  
 IBAN `UA193052990000026208644070365`, email `dataman.pjt@atomicmail.io` (тема `DataMan donate`). Приложение остаётся бесплатным и офлайн.
 
-## Сайт проекта
+## Сайт проекта и скачивание
 
-https://dataman-pjt.xo.je/ffmpeg-studio.php — страница приложения. Ссылка на APK появится после публичного релиза.
+- Страница: https://dataman-pjt.xo.je/ffmpeg-studio.php
+- GitHub release (debug): https://github.com/DataMan-project/ffmpeg-studio/releases/download/v1.0/ffmpeg-studio-1.0-debug.apk
+- MEGA-зеркало того же debug-сборки: https://mega.nz/file/pzJXgCbC#Cocu9C7n2Up8N6vVMyQADnFoxiXM4OE8uE7KeCniuX8
+- Неподписанная release-сборка: https://github.com/DataMan-project/ffmpeg-studio/releases/download/v1.0/ffmpeg-studio-1.0-unsigned.apk
