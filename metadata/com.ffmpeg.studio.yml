@@ -1,0 +1,28 @@
+Categories:
+  - Multimedia
+  - Video
+
+License: GPL-3.0-only
+
+SourceCode: https://REPLACE_ME/ffmpeg-studio
+IssueTracker: https://REPLACE_ME/ffmpeg-studio/issues
+Changelog: https://REPLACE_ME/ffmpeg-studio/blob/main/CHANGELOG.md
+
+RepoType: git
+Repo: https://REPLACE_ME/ffmpeg-studio
+
+Builds:
+  - versionName: 1.0
+    versionCode: 1
+    commit: REPLACE_WITH_COMMIT_HASH
+    prebuild:
+      - sed -i '/aapt2FromMavenOverride/d' gradle.properties
+      - echo 'sdk.dir=/opt/android-sdk' > local.properties
+    gradle:
+      - app
+    output: app/build/outputs/apk/debug/app-debug.apk
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: 1.0
+CurrentVersionCode: 1

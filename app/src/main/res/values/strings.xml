@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">FFmpeg Studio</string>
+    <string name="app_subtitle">Автономный FFmpeg медиа-кодер</string>
+</resources>
