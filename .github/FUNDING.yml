@@ -1,0 +1,4 @@
+# Shows a "Sponsor this project" link on the repository page.
+# Full GitHub Sponsors needs identity/payment verification in the web UI;
+# this custom link works without it.
+custom: ["https://dataman-pjt.xo.je/donate.php"]
