@@ -43,7 +43,8 @@ android.aapt2FromMavenOverride=/root/bin/aapt2
 
 **GPL-3.0-only** — см. [LICENSE](LICENSE). Зависимость `dev.ffmpegkit-maintained:ffmpeg-kit-full-gpl:6.0.4` также распространяется по GPL.
 
-Метаданные для F-Droid: [`metadata/com.ffmpeg.studio.yml`](metadata/com.ffmpeg.studio.yml). Перед отправкой замените `REPLACE_ME` на URL репозитория и укажите реальный `commit`.
+Метаданные для F-Droid: [`metadata/com.ffmpeg.studio.yml`](metadata/com.ffmpeg.studio.yml).  
+**Подробная инструкция по подключению к F-Droid:** [`docs/FDROID.md`](docs/FDROID.md).
 
 ## Поддержка
 
