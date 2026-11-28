@@ -45,6 +45,11 @@ android.aapt2FromMavenOverride=/root/bin/aapt2
 
 Метаданные для F-Droid: [`metadata/com.ffmpeg.studio.yml`](metadata/com.ffmpeg.studio.yml). Перед отправкой замените `REPLACE_ME` на URL репозитория и укажите реальный `commit`.
 
+## Поддержка
+
+Добровольная поддержка: https://dataman-pjt.xo.je/donate.php  
+IBAN `UA193052990000026208644070365`, email `dataman.pjt@atomicmail.io` (тема `DataMan donate`). Приложение остаётся бесплатным и офлайн.
+
 ## Сайт проекта
 
 https://dataman-pjt.xo.je/ffmpeg-studio.php — страница приложения. Ссылка на APK появится после публичного релиза.
