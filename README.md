@@ -21,9 +21,13 @@ https://github.com/DataMan-project/ffmpeg-studio
 ```bash
 git clone https://github.com/DataMan-project/ffmpeg-studio.git
 cd ffmpeg-studio
-./gradlew assembleDebug
-# APK: app/build/outputs/apk/debug/app-debug.apk
+./gradlew assembleDebug   # APK: app/build/outputs/apk/debug/app-debug.apk
+./gradlew assembleRelease # APK: app/build/outputs/apk/release/app-release-unsigned.apk
 ```
+
+Подпись release включается только при наличии keystore (`KEYSTORE_PATH` или
+`my-upload-key.jks` в корне проекта). Без ключа сборка остаётся неподписанной —
+так её собирает и подписывает своим ключом F-Droid.
 
 Требуется Android SDK 36 и JDK 21. В локальном sandbox-окружении в `gradle.properties` может присутствовать строка
 
