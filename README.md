@@ -14,9 +14,13 @@
 - Вывод `<исходник>_output.<расширение>` рядом с исходником через MediaStore или в выбранную папку SAF.
 - Интерфейс: RU / EN / DE / FR / ES / ZH. Нет рекламы, отслеживания и Google-сервисов.
 
-## Сборка
+## Репозиторий и сборка
+
+https://github.com/DataMan-project/ffmpeg-studio
 
 ```bash
+git clone https://github.com/DataMan-project/ffmpeg-studio.git
+cd ffmpeg-studio
 ./gradlew assembleDebug
 # APK: app/build/outputs/apk/debug/app-debug.apk
 ```
