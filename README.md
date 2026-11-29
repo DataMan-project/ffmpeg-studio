@@ -42,7 +42,7 @@ cd ffmpeg-studio
 ./gradlew assembleRelease # APK: app/build/outputs/apk/release/app-release-unsigned.apk
 ```
 
-Requires JDK 21 and Android SDK 36. Release signing is enabled only when a keystore is present (`KEYSTORE_PATH` or `my-upload-key.jks` in the project root). Without a key the build stays unsigned — that is exactly how F-Droid builds and signs it with its own key.
+Requires JDK 21 and Android SDK 36. Release signing is enabled only when a keystore is present (`KEYSTORE_PATH` or `my-upload-key.jks` in the project root). Without a key the build stays unsigned.
 
 In a local sandbox `gradle.properties` may contain:
 
@@ -50,14 +50,11 @@ In a local sandbox `gradle.properties` may contain:
 android.aapt2FromMavenOverride=/root/bin/aapt2
 ```
 
-That line is **not published** and must be removed for GitHub / F-Droid builds. The F-Droid metadata removes it automatically in `prebuild`. `local.properties`, `debug.keystore` and key files are excluded from the repository.
+That line is **not published** and must be removed for public builds. `local.properties`, `debug.keystore` and key files are excluded from the repository.
 
 ### License
 
 **GPL-3.0-only** — see [LICENSE](LICENSE). The `dev.ffmpegkit-maintained:ffmpeg-kit-full-gpl:6.0.4` dependency is GPL as well.
-
-F-Droid metadata: [`metadata/com.ffmpeg.studio.yml`](metadata/com.ffmpeg.studio.yml).  
-**Detailed F-Droid submission guide:** [`docs/FDROID.md`](docs/FDROID.md).
 
 ### Support
 
@@ -113,7 +110,7 @@ cd ffmpeg-studio
 ./gradlew assembleRelease # APK: app/build/outputs/apk/release/app-release-unsigned.apk
 ```
 
-Требуется JDK 21 и Android SDK 36. Подпись release включается только при наличии keystore (`KEYSTORE_PATH` или `my-upload-key.jks` в корне проекта). Без ключа сборка остаётся неподписанной — так её собирает и подписывает своим ключом F-Droid.
+Требуется JDK 21 и Android SDK 36. Подпись release включается только при наличии keystore (`KEYSTORE_PATH` или `my-upload-key.jks` в корне проекта). Без ключа сборка остаётся неподписанной.
 
 В локальном sandbox-окружении в `gradle.properties` может присутствовать строка
 
@@ -121,16 +118,13 @@ cd ffmpeg-studio
 android.aapt2FromMavenOverride=/root/bin/aapt2
 ```
 
-Она нужна только для этого окружения. **Перед сборкой на GitHub / F-Droid её нужно удалить** — метаданные F-Droid делают это автоматически на этапе `prebuild`.
+Она нужна только для этого окружения. **Перед публичной сборкой её нужно удалить.**
 
 `local.properties`, `debug.keystore` и файлы ключей в репозиторий не включаются.
 
 ### Лицензия
 
 **GPL-3.0-only** — см. [LICENSE](LICENSE). Зависимость `dev.ffmpegkit-maintained:ffmpeg-kit-full-gpl:6.0.4` также распространяется по GPL.
-
-Метаданные для F-Droid: [`metadata/com.ffmpeg.studio.yml`](metadata/com.ffmpeg.studio.yml).  
-**Подробная инструкция по подключению к F-Droid:** [`docs/FDROID.md`](docs/FDROID.md).
 
 ### Поддержка
 
