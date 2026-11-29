@@ -221,6 +221,7 @@ class FFmpegViewModel(application: Application) : AndroidViewModel(application) 
 
             FFmpegManager.generateSyntheticTestVideo(
                 outputPath = sampleFile.absolutePath,
+                translate = { text -> tr(text) },
                 onLog = { addLog(it.text, it.level) },
                 onComplete = { success, err ->
                     _isAnalyzing.value = false

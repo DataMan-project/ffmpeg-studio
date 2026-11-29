@@ -507,6 +507,7 @@ object FFmpegManager {
 
     suspend fun generateSyntheticTestVideo(
         outputPath: String,
+        translate: (String) -> String,
         onLog: (TerminalLog) -> Unit,
         onComplete: (Boolean, String?) -> Unit
     ) = withContext(Dispatchers.IO) {
@@ -516,8 +517,8 @@ object FFmpegManager {
         // Generate 5-second countdown / test source with sine wave audio
         val command = "-f lavfi -i testsrc=duration=5:size=1280x720:rate=30 -f lavfi -i sine=frequency=1000:duration=5 -c:v libx264 -pix_fmt yuv420p -c:a aac -b:a 128k -y \"$outputPath\""
 
-        onLog(TerminalLog(text = "=== Генерация синтетического тестового видео ===", level = LogLevel.INFO))
-        onLog(TerminalLog(text = "Команда: ffmpeg $command", level = LogLevel.DEBUG))
+        onLog(TerminalLog(text = translate("=== Генерация синтетического тестового видео ==="), level = LogLevel.INFO))
+        onLog(TerminalLog(text = translate("Команда: ffmpeg $command"), level = LogLevel.DEBUG))
 
         executeAsync(
             command = command,
@@ -526,10 +527,10 @@ object FFmpegManager {
             onComplete = { session ->
                 val success = ReturnCode.isSuccess(session.returnCode)
                 if (success) {
-                    onLog(TerminalLog(text = "✓ Тестовое видео успешно сгенерировано: ${file.name}", level = LogLevel.INFO))
+                    onLog(TerminalLog(text = translate("✓ Тестовое видео успешно сгенерировано: ${file.name}"), level = LogLevel.INFO))
                     onComplete(true, null)
                 } else {
-                    val err = "Ошибка генерации (Код: ${session.returnCode})"
+                    val err = translate("Ошибка генерации (Код: ${session.returnCode})")
                     onLog(TerminalLog(text = "✗ $err", level = LogLevel.ERROR))
                     onComplete(false, err)
                 }
