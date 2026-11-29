@@ -65,7 +65,7 @@ IBAN `UA193052990000026208644070365`, email `dataman.pjt@atomicmail.io` (subject
 
 - Page: https://dataman-pjt.xo.je/ffmpeg-studio.php
 - GitHub release (debug): https://github.com/DataMan-project/ffmpeg-studio/releases/download/v1.0/ffmpeg-studio-1.0-debug.apk
-- MEGA mirror of the same debug build: https://mega.nz/file/pzJXgCbC#Cocu9C7n2Up8N6vVMyQADnFoxiXM4OE8uE7KeCniuX8
+- MEGA mirror of the same debug build: https://mega.nz/file/MqAwRbZT#oau68g8tkkJdG6Mt4IkzE5C6gRPoaQfcJHpvCoVoMLw
 - Unsigned release build: https://github.com/DataMan-project/ffmpeg-studio/releases/download/v1.0/ffmpeg-studio-1.0-unsigned.apk
 
 ---
@@ -135,5 +135,5 @@ IBAN `UA193052990000026208644070365`, email `dataman.pjt@atomicmail.io` (тем�
 
 - Страница: https://dataman-pjt.xo.je/ffmpeg-studio.php
 - GitHub release (debug): https://github.com/DataMan-project/ffmpeg-studio/releases/download/v1.0/ffmpeg-studio-1.0-debug.apk
-- MEGA-зеркало того же debug-сборки: https://mega.nz/file/pzJXgCbC#Cocu9C7n2Up8N6vVMyQADnFoxiXM4OE8uE7KeCniuX8
+- MEGA-зеркало того же debug-сборки: https://mega.nz/file/MqAwRbZT#oau68g8tkkJdG6Mt4IkzE5C6gRPoaQfcJHpvCoVoMLw
 - Неподписанная release-сборка: https://github.com/DataMan-project/ffmpeg-studio/releases/download/v1.0/ffmpeg-studio-1.0-unsigned.apk
