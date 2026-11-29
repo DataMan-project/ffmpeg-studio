@@ -66,6 +66,7 @@ IBAN `UA193052990000026208644070365`, email `dataman.pjt@atomicmail.io` (subject
 - Page: https://dataman-pjt.xo.je/ffmpeg-studio.php
 - GitHub release (debug): https://github.com/DataMan-project/ffmpeg-studio/releases/download/v1.0/ffmpeg-studio-1.0-debug.apk
 - MEGA mirror of the same debug build: https://mega.nz/file/MqAwRbZT#oau68g8tkkJdG6Mt4IkzE5C6gRPoaQfcJHpvCoVoMLw
+- VirusTotal scan of the debug build (SHA-256 `62f88730bb7350aec1e2101ff5e576909ba1a38039f4c50caa75c8862ba1baeb`): https://www.virustotal.com/gui/file/62f88730bb7350aec1e2101ff5e576909ba1a38039f4c50caa75c8862ba1baeb?nocache=1
 - Unsigned release build: https://github.com/DataMan-project/ffmpeg-studio/releases/download/v1.0/ffmpeg-studio-1.0-unsigned.apk
 
 ---
@@ -136,4 +137,5 @@ IBAN `UA193052990000026208644070365`, email `dataman.pjt@atomicmail.io` (тем�
 - Страница: https://dataman-pjt.xo.je/ffmpeg-studio.php
 - GitHub release (debug): https://github.com/DataMan-project/ffmpeg-studio/releases/download/v1.0/ffmpeg-studio-1.0-debug.apk
 - MEGA-зеркало того же debug-сборки: https://mega.nz/file/MqAwRbZT#oau68g8tkkJdG6Mt4IkzE5C6gRPoaQfcJHpvCoVoMLw
+- Проверка debug-сборки VirusTotal (SHA-256 `62f88730bb7350aec1e2101ff5e576909ba1a38039f4c50caa75c8862ba1baeb`): https://www.virustotal.com/gui/file/62f88730bb7350aec1e2101ff5e576909ba1a38039f4c50caa75c8862ba1baeb?nocache=1
 - Неподписанная release-сборка: https://github.com/DataMan-project/ffmpeg-studio/releases/download/v1.0/ffmpeg-studio-1.0-unsigned.apk
