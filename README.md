@@ -5,20 +5,7 @@
 <a id="english"></a>
 ## English
 
-Offline video and audio encoder for Android. One file at a time: pick a source, optionally choose an output folder, adjust the options or take a preset, then tap 
-
-<img width="1080" height="2460" alt="1000285366" src="https://github.com/user-attachments/assets/60487373-986d-43d4-b0ad-b68dc25c9b80" />
-
-<img width="1080" height="2460" alt="1000285379" src="https://github.com/user-attachments/assets/22b90dfe-655a-4bac-bfe5-4b17c161a765" />
-<img width="1080" height="2460" alt="1000285377" src="https://github.com/user-attachments/assets/a8268cf4-a0e7-4d87-8f45-be6ac64b383d" />
-<img width="1080" height="2460" alt="1000285375" src="https://github.com/user-attachments/assets/3729c71c-6438-4932-94f9-20716c16f62e" />
-<img width="1080" height="2460" alt="1000285373" src="https://github.com/user-attachments/assets/b248e084-95eb-4ca0-ae77-d198ff0b87f9" />
-<img width="1080" height="2460" alt="1000285371" src="https://github.com/user-attachments/assets/8f4e103b-c20b-43d7-aaa1-810d91efc918" />
-<img width="1080" height="2460" alt="1000285369" src="https://github.com/user-attachments/assets/cd8f6479-e259-4fd7-a1fd-0ef2e13ec3a0" />
-
-
-
-**START ENCODING**.
+Offline video and audio encoder for Android. One file at a time: pick a source, optionally choose an output folder, adjust the options or take a preset, then tap **START ENCODING**.
 
 ### Features
 
@@ -45,13 +32,7 @@ cd ffmpeg-studio
 
 Requires JDK 21 and Android SDK 36. Release signing is enabled only when a keystore is present (`KEYSTORE_PATH` or `my-upload-key.jks` in the project root). Without a key the build stays unsigned.
 
-In a local sandbox `gradle.properties` may contain:
-
-```
-android.aapt2FromMavenOverride=/root/bin/aapt2
-```
-
-That line is **not published** and must be removed for public builds. `local.properties`, `debug.keystore` and key files are excluded from the repository.
+`local.properties`, `debug.keystore` and key files are excluded from the repository.
 
 ### License
 
@@ -101,14 +82,6 @@ cd ffmpeg-studio
 ```
 
 Требуется JDK 21 и Android SDK 36. Подпись release включается только при наличии keystore (`KEYSTORE_PATH` или `my-upload-key.jks` в корне проекта). Без ключа сборка остаётся неподписанной.
-
-В локальном sandbox-окружении в `gradle.properties` может присутствовать строка
-
-```
-android.aapt2FromMavenOverride=/root/bin/aapt2
-```
-
-Она нужна только для этого окружения. **Перед публичной сборкой её нужно удалить.**
 
 `local.properties`, `debug.keystore` и файлы ключей в репозиторий не включаются.
 
