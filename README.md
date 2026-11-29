@@ -7,13 +7,15 @@
 
 Offline video and audio encoder for Android. One file at a time: pick a source, optionally choose an output folder, adjust the options or take a preset, then tap 
 
+<img width="1080" height="2460" alt="1000285366" src="https://github.com/user-attachments/assets/60487373-986d-43d4-b0ad-b68dc25c9b80" />
+
 <img width="1080" height="2460" alt="1000285379" src="https://github.com/user-attachments/assets/22b90dfe-655a-4bac-bfe5-4b17c161a765" />
 <img width="1080" height="2460" alt="1000285377" src="https://github.com/user-attachments/assets/a8268cf4-a0e7-4d87-8f45-be6ac64b383d" />
 <img width="1080" height="2460" alt="1000285375" src="https://github.com/user-attachments/assets/3729c71c-6438-4932-94f9-20716c16f62e" />
 <img width="1080" height="2460" alt="1000285373" src="https://github.com/user-attachments/assets/b248e084-95eb-4ca0-ae77-d198ff0b87f9" />
 <img width="1080" height="2460" alt="1000285371" src="https://github.com/user-attachments/assets/8f4e103b-c20b-43d7-aaa1-810d91efc918" />
 <img width="1080" height="2460" alt="1000285369" src="https://github.com/user-attachments/assets/cd8f6479-e259-4fd7-a1fd-0ef2e13ec3a0" />
-<img width="1080" height="2460" alt="1000285366" src="https://github.com/user-attachments/assets/60487373-986d-43d4-b0ad-b68dc25c9b80" />
+
 
 
 **START ENCODING**.
