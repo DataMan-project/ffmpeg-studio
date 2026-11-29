@@ -1,5 +1,0 @@
-FFmpeg Studio is an offline Android encoder built on the GPL build of FFmpegKit. Pick one video or audio file, choose a preset or tune every option, then save the result next to the source or into a folder you select via SAF.
-
-Features: libx264/libx265/libvpx-vp9, CRF or bitrate, Stream Copy, MediaCodec, resolution, FPS, pixel format; text watermark with automatic font selection by language; color correction, denoise, sharpen, grayscale, vignette, reverse, speed, rotation and trimming; command analyser with UI fixes, FFmpeg console and statistics; history of the last 50 jobs.
-
-Interface languages: RU, EN, DE, FR, ES, ZH. No ads, no tracking, no Google services. GPL-3.0.

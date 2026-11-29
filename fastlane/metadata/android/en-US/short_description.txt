@@ -1,1 +1,0 @@
-Offline video/audio encoder with presets, watermark and FFmpeg console

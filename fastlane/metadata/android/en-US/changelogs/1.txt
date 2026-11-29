@@ -1,1 +1,0 @@
-Initial release: FFmpegKit GPL encoder, presets, watermark, filters, command analyser, console, history, SAF output, 6 interface languages.
