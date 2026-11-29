@@ -19,6 +19,18 @@ Offline video and audio encoder for Android. One file at a time: pick a source, 
 - Output `<source>_output.<ext>` next to the source via MediaStore, or into a folder you select via SAF.
 - Interface: RU / EN / DE / FR / ES / ZH. No ads, no tracking, no Google services.
 
+### Screenshots
+
+<p>
+  <a href="docs/screenshots/01.jpg"><img src="docs/screenshots/01.jpg" width="180" alt="FFmpeg Studio — screen 1" /></a>
+  <a href="docs/screenshots/02.jpg"><img src="docs/screenshots/02.jpg" width="180" alt="FFmpeg Studio — screen 2" /></a>
+  <a href="docs/screenshots/03.jpg"><img src="docs/screenshots/03.jpg" width="180" alt="FFmpeg Studio — screen 3" /></a>
+  <a href="docs/screenshots/04.jpg"><img src="docs/screenshots/04.jpg" width="180" alt="FFmpeg Studio — screen 4" /></a>
+  <a href="docs/screenshots/05.jpg"><img src="docs/screenshots/05.jpg" width="180" alt="FFmpeg Studio — screen 5" /></a>
+  <a href="docs/screenshots/06.jpg"><img src="docs/screenshots/06.jpg" width="180" alt="FFmpeg Studio — screen 6" /></a>
+  <a href="docs/screenshots/07.jpg"><img src="docs/screenshots/07.jpg" width="180" alt="FFmpeg Studio — screen 7" /></a>
+</p>
+
 ### Repository and build
 
 https://github.com/DataMan-project/ffmpeg-studio
@@ -77,6 +89,18 @@ IBAN `UA193052990000026208644070365`, email `dataman.pjt@atomicmail.io` (subject
 - Консоль FFmpeg, журнал и статистика, история последних 50 заданий.
 - Вывод `<исходник>_output.<расширение>` рядом с исходником через MediaStore или в выбранную папку SAF.
 - Интерфейс: RU / EN / DE / FR / ES / ZH. Нет рекламы, отслеживания и Google-сервисов.
+
+### Скриншоты
+
+<p>
+  <a href="docs/screenshots/01.jpg"><img src="docs/screenshots/01.jpg" width="180" alt="FFmpeg Studio — экран 1" /></a>
+  <a href="docs/screenshots/02.jpg"><img src="docs/screenshots/02.jpg" width="180" alt="FFmpeg Studio — экран 2" /></a>
+  <a href="docs/screenshots/03.jpg"><img src="docs/screenshots/03.jpg" width="180" alt="FFmpeg Studio — экран 3" /></a>
+  <a href="docs/screenshots/04.jpg"><img src="docs/screenshots/04.jpg" width="180" alt="FFmpeg Studio — экран 4" /></a>
+  <a href="docs/screenshots/05.jpg"><img src="docs/screenshots/05.jpg" width="180" alt="FFmpeg Studio — экран 5" /></a>
+  <a href="docs/screenshots/06.jpg"><img src="docs/screenshots/06.jpg" width="180" alt="FFmpeg Studio — экран 6" /></a>
+  <a href="docs/screenshots/07.jpg"><img src="docs/screenshots/07.jpg" width="180" alt="FFmpeg Studio — экран 7" /></a>
+</p>
 
 ### Репозиторий и сборка
 
