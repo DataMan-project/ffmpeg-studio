@@ -5,7 +5,18 @@
 <a id="english"></a>
 ## English
 
-Offline video and audio encoder for Android. One file at a time: pick a source, optionally choose an output folder, adjust the options or take a preset, then tap **START ENCODING**.
+Offline video and audio encoder for Android. One file at a time: pick a source, optionally choose an output folder, adjust the options or take a preset, then tap 
+
+<img width="1080" height="2460" alt="1000285366" src="https://github.com/user-attachments/assets/7ec2b28e-30db-4eaf-aa9a-c81e0a294104" />
+
+<img width="1080" height="2460" alt="1000285379" src="https://github.com/user-attachments/assets/7de3252e-8312-4a07-9a00-79a151575843" />
+<img width="1080" height="2460" alt="1000285377" src="https://github.com/user-attachments/assets/9db4b73c-d17e-4e65-81b8-5c0e068c2e62" />
+<img width="1080" height="2460" alt="1000285375" src="https://github.com/user-attachments/assets/a1adfe5a-1967-4fd6-8b89-da557ac0970f" />
+<img width="1080" height="2460" alt="1000285373" src="https://github.com/user-attachments/assets/329301dd-c010-403f-8153-0baec8bfbbc6" />
+<img width="1080" height="2460" alt="1000285371" src="https://github.com/user-attachments/assets/e132ee71-b7e4-47aa-ac62-f030ee341be8" />
+<img width="1080" height="2460" alt="1000285369" src="https://github.com/user-attachments/assets/cf38c177-fea1-4207-8b5e-c380f3a7ebcb" />
+
+**START ENCODING**.
 
 ### Features
 
